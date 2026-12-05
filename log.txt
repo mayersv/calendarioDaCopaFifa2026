@@ -21391,3 +21391,11 @@
 [04/12/2026 17:44:20] Extraídos com sucesso 0 placares (ao vivo ou encerrados) da página da FIFA.
 [04/12/2026 17:44:20] Nenhuma alteração de placar foi realizada nesta rodada.
 [04/12/2026 17:44:20] Não há jogos em andamento no momento. Finalizando rotina.
+[05/12/2026 00:40:15] Iniciando rotina de atualização de placares...
+[05/12/2026 00:40:15] Executando iteração 1 do ciclo de atualização...
+[05/12/2026 00:40:15] Encontradas 1 partidas para verificar (Jogos Ao Vivo ativos: False).
+[05/12/2026 00:40:24] Navegando para https://www.fifa.com/pt/tournaments/mens/worldcup/canadamexicousa2026/scores-fixtures?country=BR&wtw-filter=ALL&stage=Segundas+de+final%2COitavas+de+final%2CQuartas+de+final%2CSemifinal%2CDecisão+do+3.º+lugar%2CFinal&team=none...
+[05/12/2026 00:40:33] Encontrados 31 elementos de partidas na página da FIFA.
+[05/12/2026 00:40:34] Extraídos com sucesso 0 placares (ao vivo ou encerrados) da página da FIFA.
+[05/12/2026 00:40:34] Nenhuma alteração de placar foi realizada nesta rodada.
+[05/12/2026 00:40:34] Não há jogos em andamento no momento. Finalizando rotina.
